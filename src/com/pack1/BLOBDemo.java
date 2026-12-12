@@ -65,7 +65,6 @@ public class BLOBDemo {
 				Blob b =rs.getBlob(1);
 				byte arr[]= b.getBytes(1, (int)b.length());
 				fos.write(arr);
-				IO.println(arr);
 				IO.println("retrived");
 			}
 			fos.close();			
